@@ -1,6 +1,6 @@
 {
   "name": "Corvus",
-  "description": "Gamified aesthetic dashboard for attendance.",
+  "description": "Gamified attendance tracker.",
   "requestFramePermissions": ["notifications"],
   "majorCapabilities": []
 }
